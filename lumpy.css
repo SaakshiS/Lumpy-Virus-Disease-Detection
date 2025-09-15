@@ -1,0 +1,181 @@
+body {
+    font-family: sans-serif;
+    background-color: #eeeeee;
+  }
+  
+  .file-upload {
+    background-color: #ffffff;
+    width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .file-upload-btn {
+    width: 100%;
+    margin: 0;
+    color: #fff;
+    background: #0b2f3a;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    border-bottom: 4px solid #091e25;
+    transition: all .2s ease;
+    outline: none;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  
+  .file-upload-btn:hover {
+    background: #091e25;
+    color: #ffffff;
+    transition: all .2s ease;
+    cursor: pointer;
+  }
+  
+  .file-upload-btn:active {
+    border: 0;
+    transition: all .2s ease;
+  }
+  
+  .file-upload-content {
+    display: none;
+    text-align: center;
+  }
+  
+  .file-upload-input {
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    outline: none;
+    opacity: 0;
+    cursor: pointer;
+  }
+  
+  .image-upload-wrap {
+    margin-top: 20px;
+    border: 4px dashed #091e25;
+    position: relative;
+  }
+  
+  .image-dropping,
+  .image-upload-wrap:hover {
+    background-color: #1c4655;
+    border: 4px dashed #ffffff;
+  }
+  
+  .image-title-wrap {
+    padding: 0 15px 15px 15px;
+    color: #222;
+  }
+  
+  .drag-text {
+    text-align: center;
+  }
+  
+  .drag-text h3 {
+    font-weight: 100;
+    text-transform: uppercase;
+    color: #252422e1;
+    padding: 60px 0;
+  }
+  
+  .file-upload-image {
+    max-height: 200px;
+    max-width: 200px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .remove-image {
+    width: 200px;
+    margin: 0;
+    color: #fff;
+    background: #cd4535;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    border-bottom: 4px solid #b02818;
+    transition: all .2s ease;
+    outline: none;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  
+  .remove-image:hover {
+    background: #c13b2a;
+    color: #ffffff;
+    transition: all .2s ease;
+    cursor: pointer;
+  }
+  
+  .remove-image:active {
+    border: 0;
+    transition: all .2s ease;
+  }
+  
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  #detection-title{
+    height:10rem;
+    background-color: #091e25;
+    text-align: center;
+    text-decoration-color: white;
+  }
+  #lumpy{
+    height:25rem;
+  }
+  #footer{
+    text-align: center;
+    color:grey;
+    padding: 7% 7%;
+  }
+  h1{
+    color:white;
+    margin-left: 13rem;
+  }
+  .container-fluid{
+    padding:3% 15%;
+  }
+  .navbar-brand{
+    font-family:"ubuntu";
+    font-size:2.5rem;
+    font-weight:bold;
+  }
+  .navbar{
+    padding:  0 0 4.5rem;
+  }
+  .nav-item{
+    padding:0 18px;
+  }
+  .nav-link{
+    font-weight: bold;
+    font-size: 1.4rem;
+  }
+  .carousel-item{
+    padding:0% 15%;
+  }
+  
+  #footer {
+    padding: 3%;
+    text-align: center;
+  }
+  
+  .footer-icon {
+    padding: 1%;
+    color: black;
+  }
+  
+  #lumpy-result {
+    height: 100%;
+    position: relative;
+    left: 28rem;
+    top: 2rem;
+    margin-bottom: 2rem;
+  }
+  
